@@ -1,7 +1,7 @@
 ---
 title: BOSS直聘——如何打招呼
 published: 2026-07-27
-pinned: true
+pinned: false
 description: 一篇告诉你如何在BOSS直聘打招呼文章
 tags: [resume、experience、AI、Greeting]
 category: experience
