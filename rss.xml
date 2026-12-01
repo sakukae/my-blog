@@ -1,4 +1,81 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Kaku</title><description>Kaku site</description><link>https://kakue.top/</link><templateTheme>Firefly</templateTheme><templateThemeVersion>6.10.7</templateThemeVersion><templateThemeUrl>https://github.com/CuteLeaf/Firefly</templateThemeUrl><lastBuildDate>2026年12月1日 14:38:58</lastBuildDate><item><title>如何写好一份简历</title><link>https://kakue.top/posts/experience/resume/</link><guid isPermaLink="true">https://kakue.top/posts/experience/resume/</guid><description>一篇告诉你如何写简历的文章</description><pubDate>Mon, 27 Jul 2026 00:00:00 GMT</pubDate><content:encoded>&lt;blockquote&gt;&lt;p&gt;前言：对于求职者来说，简历是必不可少的一张门票，这篇文章用于讲述如何写好一份简历，给自己的“门票”升座。&lt;/p&gt;&lt;/blockquote&gt;
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Kaku</title><description>Kaku site</description><link>https://kakue.top/</link><templateTheme>Firefly</templateTheme><templateThemeVersion>6.10.7</templateThemeVersion><templateThemeUrl>https://github.com/CuteLeaf/Firefly</templateThemeUrl><lastBuildDate>2026年12月1日 14:43:33</lastBuildDate><item><title>AI 行业日报（2026-12-01）</title><link>https://kakue.top/posts/daily/2026-12-01-ai-daily/</link><guid isPermaLink="true">https://kakue.top/posts/daily/2026-12-01-ai-daily/</guid><description>2026 年 12 月 1 日 AI 行业动态整理，覆盖模型发布、开源模型、产品更新、行业与资本动态，并附信息来源。</description><pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate><content:encoded>&lt;blockquote&gt;&lt;p&gt;本期整理 2026 年 12 月 1 日前后公开报道的 AI 行业动态，分为模型与开源、产品与工具、行业与资本、关注要点四个部分。条目以公开来源为准；涉及评测、定价和融资金额的内容，具体口径以官方公告或原始报道为准。&lt;/p&gt;&lt;/blockquote&gt;
+&lt;section&gt;&lt;h2&gt;一、今日概览&lt;a href=&quot;#一今日概览&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;模型与开源&lt;/strong&gt;：字节 Seed Audio 1.5、Mistral Clipstral、Ai2 Olmicro、百度文心 Unlimited SVG 等动态集中在音频生成、多模态嵌入、端侧小模型和矢量化视觉理解方向。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;产品与工具&lt;/strong&gt;：Anthropic Claude Projects 面向 Team / Enterprise 套餐开放 beta；GitHub Copilot 代码评审重构为 Lite、Balanced、Max 分层；AI 编程工具继续围绕 Agent、代码审查和团队协作演进。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;行业与资本&lt;/strong&gt;：AI 推理基础设施继续受到资本关注；模型路由、定价调整、安全治理和开源可复现性是近期值得跟踪的主线。&lt;/li&gt;
+&lt;/ul&gt;&lt;/section&gt;
+&lt;section&gt;&lt;h2&gt;二、模型与开源动态&lt;a href=&quot;#二模型与开源动态&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;section&gt;&lt;h3&gt;1. 字节 Seed Audio 1.5：音频生成支持视频参考与分轨输出&lt;a href=&quot;#1-字节-seed-audio-15音频生成支持视频参考与分轨输出&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;字节 Seed 发布音频生成模型 Seed Audio 1.5，面向影视、广告、有声书等专业音频生产场景。公开信息显示，模型新增视频模态参考，支持 30 多个语种的视频翻配；可独立输出人声、音效、环境声等分轨，单次生成时长由约 2 分钟提升至 6 分钟，时间戳控制覆盖全部音频要素。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;关注点&lt;/strong&gt;：音频生成正在从“合成一段声音”走向可拆分、可控、可对接后期制作流程的生产工具；分轨输出和时长控制是专业场景的关键能力。&lt;/p&gt;&lt;/section&gt;&lt;section&gt;&lt;h3&gt;2. Mistral Clipstral：开源多模态嵌入模型&lt;a href=&quot;#2-mistral-clipstral开源多模态嵌入模型&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;Mistral 发布开源权重多模态嵌入模型 Mistral Multimodal Embed（Clipstral）。公开资料显示，模型参数量约 1.24B，将图像、视频和多语言文本映射到共享向量空间，用于跨模态检索等场景。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;关注点&lt;/strong&gt;：多模态嵌入把图片、视频和文本统一表示为向量，可服务于内容搜索、素材召回和推荐系统；开源权重便于本地评估与私有化部署。&lt;/p&gt;&lt;/section&gt;&lt;section&gt;&lt;h3&gt;3. Ai2 Olmicro：混合架构开源小模型套件&lt;a href=&quot;#3-ai2-olmicro混合架构开源小模型套件&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;Ai2（Allen Institute for AI）发布 Olmicro 套件，包含 275M 至 2.7B 五个尺寸的开源基座语言模型。公开资料显示，模型采用循环层与全注意力层结合的混合架构，支持 64K 上下文；训练检查点、训练数据、代码和逐实例评测产物可随模型获取。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;关注点&lt;/strong&gt;：小模型方向的竞争重点不只是参数规模，还包括上下文内存占用、端侧部署成本、训练过程可复现性和评测透明度。&lt;/p&gt;&lt;/section&gt;&lt;section&gt;&lt;h3&gt;4. 百度文心 Unlimited SVG：图像矢量化模型开源&lt;a href=&quot;#4-百度文心-unlimited-svg图像矢量化模型开源&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;据公开报道，百度发布并开源文心 Unlimited SVG，能够理解图像中的物体、轮廓、颜色和空间关系，区分前景与背景，推理遮挡关系，并按图层顺序重绘为可编辑 SVG。报道称模型激活参数约 0.5B，可生成超过 10000 个 Token 的复杂 SVG 内容，并已同步至 Hugging Face 和 GitHub。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;关注点&lt;/strong&gt;：结构化视觉输出把图像转换为带坐标、分组和图层信息的矢量图，可用于设计素材、图纸编辑和后续程序化处理；实际效果仍需结合具体图像复杂度验证。&lt;/p&gt;&lt;/section&gt;&lt;/section&gt;
+&lt;section&gt;&lt;h2&gt;三、产品与工具更新&lt;a href=&quot;#三产品与工具更新&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;section&gt;&lt;h3&gt;1. Claude Projects 面向 Team / Enterprise 开放 beta&lt;a href=&quot;#1-claude-projects-面向-team--enterprise-开放-beta&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;Anthropic 将重新设计的 Projects 体验以 beta 形式带到 Team 和 Enterprise 套餐。公开介绍中，每个项目包含一个 coordinator 主对话；Claude 可将任务拆分到独立线程并行执行，云端线程可借助项目记忆在会话结束后继续工作。旧项目更名为 classic projects，仍可继续使用。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;关注点&lt;/strong&gt;：AI 编程与知识工具正在从单轮问答走向项目级协作；任务拆分、并行线程、项目记忆和上下文连续性，是团队使用 AI 的关键能力。&lt;/p&gt;&lt;/section&gt;&lt;section&gt;&lt;h3&gt;2. GitHub Copilot 代码评审分层重构&lt;a href=&quot;#2-github-copilot-代码评审分层重构&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;GitHub 将 Copilot 代码评审重构为 Lite、Balanced 和 Max 层级。公开报道提到，Lite 和 Balanced 层级由多个独立评审 Agent 与结果聚合构成，Max 层级面向高风险 PR。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;关注点&lt;/strong&gt;：代码审查正在成为 AI 辅助开发流程中的独立环节；评审重点覆盖逻辑正确性、性能、安全风险、项目规范和可维护性。对开发者而言，能解释 AI 评审结论、定位问题并完成重构，比单纯接受建议更重要。&lt;/p&gt;&lt;/section&gt;&lt;section&gt;&lt;h3&gt;3. AI 编程工具继续向 Agent 与品牌整合演进&lt;a href=&quot;#3-ai-编程工具继续向-agent-与品牌整合演进&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;公开行业消息中，AI 编程产品继续围绕 Agent 工作流、终端与桌面端协同、第三方模型接入进行整合。不同工具的品牌归属和产品形态会持续调整，建议以各产品官方文档为准。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;关注点&lt;/strong&gt;：前端和全栈开发者需要关注的不只是“用 AI 生成代码”，还包括任务拆解、上下文组织、Prompt 迭代、调试重构、AI 代码审查与结果修正。&lt;/p&gt;&lt;/section&gt;&lt;/section&gt;
+&lt;section&gt;&lt;h2&gt;四、行业与资本动态&lt;a href=&quot;#四行业与资本动态&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;section&gt;&lt;h3&gt;1. AI 推理基础设施受到持续关注&lt;a href=&quot;#1-ai-推理基础设施受到持续关注&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;公开报道中，围绕 vLLM 生态的 Inferact 完成种子轮融资，融资额约 1.5 亿美元，估值约 8 亿美元；投资方包括 a16z、Lightspeed、Sequoia Capital、Altimeter Capital、Redpoint Ventures 和 ZhenFund 等。报道同时提到，公司使命是将 vLLM 发展为全球领先的 AI 推理引擎，降低推理成本并提升推理速度。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;关注点&lt;/strong&gt;：模型能力增长之外，推理成本、吞吐、稳定性和硬件利用率决定企业落地效果；推理基础设施仍是 AI 工程方向的重点赛道。&lt;/p&gt;&lt;/section&gt;&lt;section&gt;&lt;h3&gt;2. 模型路由与定价调整需要持续跟踪&lt;a href=&quot;#2-模型路由与定价调整需要持续跟踪&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;行业报道提到，部分 Google Gemini 模型在 12 月 1 日发生版本路由切换，部分 Gemini 4 模型 introductory price 到期后价格翻倍。涉及函数调用、thought_signature 校验、采样参数等行为变化时，调用方需要回归测试并固定经过验证的模型版本。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;关注点&lt;/strong&gt;：模型更新不再总是以显式公告出现；应用侧应记录模型版本、保留评测基线，并在 CI 中加入冒烟测试，避免路由或定价变化导致行为漂移。&lt;/p&gt;&lt;/section&gt;&lt;section&gt;&lt;h3&gt;3. 安全治理与开源透明度并行推进&lt;a href=&quot;#3-安全治理与开源透明度并行推进&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;Anthropic 相关报道显示，下一代模型预训练节奏被延后，部分员工转入安全团队；公司管理层同时提出前沿 AI 发展与监管原则相关讨论。开源侧则通过公开检查点、训练数据、代码和评测结果提升可复现性。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;关注点&lt;/strong&gt;：AI 行业同时在两条线上推进：一是模型安全、对齐和发布节奏；二是开源资源、训练过程和评测结果的透明化。开发者选型时可以同时评估模型能力、许可证、部署成本和可复现程度。&lt;/p&gt;&lt;/section&gt;&lt;/section&gt;
+&lt;section&gt;&lt;h2&gt;五、对开发者的可落地启示&lt;a href=&quot;#五对开发者的可落地启示&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;前端 / 全栈学习主线不变&lt;/strong&gt;：JavaScript / TypeScript、主流框架、组件设计、状态管理、浏览器机制、性能优化和工程化仍是基础；AI 工具是协同放大器，不能替代基本功。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;重点练习 AI 代码审查&lt;/strong&gt;：拿到 AI 生成组件后，主动识别逻辑错误、性能陷阱、安全风险和规范问题，并说明优化取舍。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;关注模型接入工程实践&lt;/strong&gt;：记录模型版本、隔离实验结果、固定评测基线，避免模型静默切换导致线上行为漂移。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;开源选型先看许可证与部署成本&lt;/strong&gt;：嵌入模型、小模型和视觉矢量化模型适合本地评估；引入前确认许可证、硬件需求、数据来源和评测口径。&lt;/li&gt;
+&lt;/ol&gt;&lt;/section&gt;
+&lt;section&gt;&lt;h2&gt;六、信息来源&lt;a href=&quot;#六信息来源&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;序号&lt;/th&gt;&lt;th&gt;来源&lt;/th&gt;&lt;th&gt;标题 / 内容&lt;/th&gt;&lt;th&gt;主要贡献&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;1&lt;/td&gt;&lt;td&gt;AIHOT&lt;/td&gt;&lt;td&gt;《AI 日报：今日 AI 新闻与人工智能最新消息（12 月 1 日）》&lt;/td&gt;&lt;td&gt;Seed Audio 1.5、Clipstral、Olmicro、Claude Projects 等条目汇总&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;2&lt;/td&gt;&lt;td&gt;iCreat AI News&lt;/td&gt;&lt;td&gt;《AI Daily 2026-12-01》&lt;/td&gt;&lt;td&gt;Anthropic 模型节奏、Decido、GitHub Copilot 评审分层、产品整合等行业动态&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;3&lt;/td&gt;&lt;td&gt;The Neuron&lt;/td&gt;&lt;td&gt;《Everything That Happened in AI Today, December 1, 2026》&lt;/td&gt;&lt;td&gt;Anthropic 安全与发布节奏、产品更新、融资汇总&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;4&lt;/td&gt;&lt;td&gt;今日头条 / 上海证券报&lt;/td&gt;&lt;td&gt;《百度开源文心 Unlimited SVG 支持本地部署》&lt;/td&gt;&lt;td&gt;文心 Unlimited SVG 参数、SVG 输出能力与开源渠道&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;5&lt;/td&gt;&lt;td&gt;36氪&lt;/td&gt;&lt;td&gt;《vLLM Team Officially Launches Startup, Secures $150M in Financing》&lt;/td&gt;&lt;td&gt;Inferact 种子轮融资、估值、投资方与推理基础设施方向&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;6&lt;/td&gt;&lt;td&gt;DEV Community&lt;/td&gt;&lt;td&gt;《AI Daily Digest December 1, 2026》&lt;/td&gt;&lt;td&gt;Gemini 模型路由、定价调整与回归测试关注点&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;7&lt;/td&gt;&lt;td&gt;微博 / 贝壳财经、半导体投资联盟&lt;/td&gt;&lt;td&gt;Seed TTS 3.0、Ai2 Olmicro 公开动态&lt;/td&gt;&lt;td&gt;语音模型定价、语种 / 方言支持，Olmicro 训练产物与许可证补充&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;section&gt;&lt;h3&gt;完整 URL&lt;a href=&quot;#完整-url&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;&lt;ol&gt;
+&lt;li&gt;&lt;a href=&quot;https://aihot.news/daily&quot; target=&quot;_blank&quot;&gt;https://aihot.news/daily&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://icreat.ai/ai-news/daily/2026-12-01&quot; target=&quot;_blank&quot;&gt;https://icreat.ai/ai-news/daily/2026-12-01&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-1-2026/&quot; target=&quot;_blank&quot;&gt;https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-1-2026/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;http://m.toutiao.com/group/7714217214462706191/&quot; target=&quot;_blank&quot;&gt;http://m.toutiao.com/group/7714217214462706191/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://eu.36kr.com/en/p/3651294559003015&quot; target=&quot;_blank&quot;&gt;https://eu.36kr.com/en/p/3651294559003015&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://dev.to/hiroki-ii-ai/ai-daily-digest-december-1-2026-anthropic-hits-the-brakes-openai-proposes-a-superintelligence-3oj4&quot; target=&quot;_blank&quot;&gt;https://dev.to/hiroki-ii-ai/ai-daily-digest-december-1-2026-anthropic-hits-the-brakes-openai-proposes-a-superintelligence-3oj4&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://m.weibo.cn/detail/5371321114429357&quot; target=&quot;_blank&quot;&gt;https://m.weibo.cn/detail/5371321114429357&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://m.weibo.cn/detail/5371318150370627&quot; target=&quot;_blank&quot;&gt;https://m.weibo.cn/detail/5371318150370627&lt;/a&gt;&lt;/li&gt;
+&lt;/ol&gt;&lt;blockquote&gt;&lt;p&gt;说明：本期未添加本地配图。现有公开报道图片多为社交平台截图或厂商配图，版权与二次使用口径不统一；为避免在博客仓库中引入来源不明的图片资源，文章先以文字条目和来源链接呈现。后续若需要配图，可使用可自由使用的图标 / 示意图，并在文章中注明图片来源与许可证。&lt;/p&gt;&lt;/blockquote&gt;&lt;/section&gt;&lt;/section&gt;</content:encoded></item><item><title>如何写好一份简历</title><link>https://kakue.top/posts/experience/resume/</link><guid isPermaLink="true">https://kakue.top/posts/experience/resume/</guid><description>一篇告诉你如何写简历的文章</description><pubDate>Mon, 27 Jul 2026 00:00:00 GMT</pubDate><content:encoded>&lt;blockquote&gt;&lt;p&gt;前言：对于求职者来说，简历是必不可少的一张门票，这篇文章用于讲述如何写好一份简历，给自己的“门票”升座。&lt;/p&gt;&lt;/blockquote&gt;
 &lt;section&gt;&lt;h2&gt;一、准备简历模板&lt;a href=&quot;#一准备简历模板&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;在这里直接开门见山，推荐几个优质的简历编辑网站&lt;/p&gt;&lt;ol&gt;
 &lt;li&gt;&lt;strong&gt;魔方简历&lt;/strong&gt;：&lt;a href=&quot;https://magicv.art/zh&quot; target=&quot;_blank&quot;&gt;https://magicv.art/zh&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;&lt;p&gt;推荐理由：模板好看、页面清透、开源免费，支持本地存储简历&lt;/p&gt;&lt;p&gt;缺点：自由度较差&lt;/p&gt;&lt;ol&gt;
@@ -410,84 +487,7 @@ OpenCode&lt;br /&gt;
 &lt;li&gt;创意类、逻辑推理类 → AI擅长&lt;/li&gt;
 &lt;li&gt;实时信息、精确计算、法律医疗建议 → 需要人工验证&lt;/li&gt;
 &lt;li&gt;知道什么时候该停止用AI，自己动手更快&lt;/li&gt;
-&lt;/ul&gt;&lt;/section&gt;&lt;/section&gt;</content:encoded></item><item><title>AI 行业日报（2026-12-01）</title><link>https://kakue.top/posts/daily/2026-12-01-ai-daily/</link><guid isPermaLink="true">https://kakue.top/posts/daily/2026-12-01-ai-daily/</guid><description>2026 年 12 月 1 日 AI 行业动态整理，覆盖模型发布、开源模型、产品更新、行业与资本动态，并附信息来源。</description><pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate><content:encoded>&lt;blockquote&gt;&lt;p&gt;本期整理 2026 年 12 月 1 日前后公开报道的 AI 行业动态，分为模型与开源、产品与工具、行业与资本、关注要点四个部分。条目以公开来源为准；涉及评测、定价和融资金额的内容，具体口径以官方公告或原始报道为准。&lt;/p&gt;&lt;/blockquote&gt;
-&lt;section&gt;&lt;h2&gt;一、今日概览&lt;a href=&quot;#一今日概览&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;模型与开源&lt;/strong&gt;：字节 Seed Audio 1.5、Mistral Clipstral、Ai2 Olmicro、百度文心 Unlimited SVG 等动态集中在音频生成、多模态嵌入、端侧小模型和矢量化视觉理解方向。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;产品与工具&lt;/strong&gt;：Anthropic Claude Projects 面向 Team / Enterprise 套餐开放 beta；GitHub Copilot 代码评审重构为 Lite、Balanced、Max 分层；AI 编程工具继续围绕 Agent、代码审查和团队协作演进。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;行业与资本&lt;/strong&gt;：AI 推理基础设施继续受到资本关注；模型路由、定价调整、安全治理和开源可复现性是近期值得跟踪的主线。&lt;/li&gt;
-&lt;/ul&gt;&lt;/section&gt;
-&lt;section&gt;&lt;h2&gt;二、模型与开源动态&lt;a href=&quot;#二模型与开源动态&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;section&gt;&lt;h3&gt;1. 字节 Seed Audio 1.5：音频生成支持视频参考与分轨输出&lt;a href=&quot;#1-字节-seed-audio-15音频生成支持视频参考与分轨输出&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;字节 Seed 发布音频生成模型 Seed Audio 1.5，面向影视、广告、有声书等专业音频生产场景。公开信息显示，模型新增视频模态参考，支持 30 多个语种的视频翻配；可独立输出人声、音效、环境声等分轨，单次生成时长由约 2 分钟提升至 6 分钟，时间戳控制覆盖全部音频要素。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;关注点&lt;/strong&gt;：音频生成正在从“合成一段声音”走向可拆分、可控、可对接后期制作流程的生产工具；分轨输出和时长控制是专业场景的关键能力。&lt;/p&gt;&lt;/section&gt;&lt;section&gt;&lt;h3&gt;2. Mistral Clipstral：开源多模态嵌入模型&lt;a href=&quot;#2-mistral-clipstral开源多模态嵌入模型&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;Mistral 发布开源权重多模态嵌入模型 Mistral Multimodal Embed（Clipstral）。公开资料显示，模型参数量约 1.24B，将图像、视频和多语言文本映射到共享向量空间，用于跨模态检索等场景。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;关注点&lt;/strong&gt;：多模态嵌入把图片、视频和文本统一表示为向量，可服务于内容搜索、素材召回和推荐系统；开源权重便于本地评估与私有化部署。&lt;/p&gt;&lt;/section&gt;&lt;section&gt;&lt;h3&gt;3. Ai2 Olmicro：混合架构开源小模型套件&lt;a href=&quot;#3-ai2-olmicro混合架构开源小模型套件&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;Ai2（Allen Institute for AI）发布 Olmicro 套件，包含 275M 至 2.7B 五个尺寸的开源基座语言模型。公开资料显示，模型采用循环层与全注意力层结合的混合架构，支持 64K 上下文；训练检查点、训练数据、代码和逐实例评测产物可随模型获取。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;关注点&lt;/strong&gt;：小模型方向的竞争重点不只是参数规模，还包括上下文内存占用、端侧部署成本、训练过程可复现性和评测透明度。&lt;/p&gt;&lt;/section&gt;&lt;section&gt;&lt;h3&gt;4. 百度文心 Unlimited SVG：图像矢量化模型开源&lt;a href=&quot;#4-百度文心-unlimited-svg图像矢量化模型开源&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;据公开报道，百度发布并开源文心 Unlimited SVG，能够理解图像中的物体、轮廓、颜色和空间关系，区分前景与背景，推理遮挡关系，并按图层顺序重绘为可编辑 SVG。报道称模型激活参数约 0.5B，可生成超过 10000 个 Token 的复杂 SVG 内容，并已同步至 Hugging Face 和 GitHub。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;关注点&lt;/strong&gt;：结构化视觉输出把图像转换为带坐标、分组和图层信息的矢量图，可用于设计素材、图纸编辑和后续程序化处理；实际效果仍需结合具体图像复杂度验证。&lt;/p&gt;&lt;/section&gt;&lt;/section&gt;
-&lt;section&gt;&lt;h2&gt;三、产品与工具更新&lt;a href=&quot;#三产品与工具更新&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;section&gt;&lt;h3&gt;1. Claude Projects 面向 Team / Enterprise 开放 beta&lt;a href=&quot;#1-claude-projects-面向-team--enterprise-开放-beta&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;Anthropic 将重新设计的 Projects 体验以 beta 形式带到 Team 和 Enterprise 套餐。公开介绍中，每个项目包含一个 coordinator 主对话；Claude 可将任务拆分到独立线程并行执行，云端线程可借助项目记忆在会话结束后继续工作。旧项目更名为 classic projects，仍可继续使用。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;关注点&lt;/strong&gt;：AI 编程与知识工具正在从单轮问答走向项目级协作；任务拆分、并行线程、项目记忆和上下文连续性，是团队使用 AI 的关键能力。&lt;/p&gt;&lt;/section&gt;&lt;section&gt;&lt;h3&gt;2. GitHub Copilot 代码评审分层重构&lt;a href=&quot;#2-github-copilot-代码评审分层重构&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;GitHub 将 Copilot 代码评审重构为 Lite、Balanced 和 Max 层级。公开报道提到，Lite 和 Balanced 层级由多个独立评审 Agent 与结果聚合构成，Max 层级面向高风险 PR。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;关注点&lt;/strong&gt;：代码审查正在成为 AI 辅助开发流程中的独立环节；评审重点覆盖逻辑正确性、性能、安全风险、项目规范和可维护性。对开发者而言，能解释 AI 评审结论、定位问题并完成重构，比单纯接受建议更重要。&lt;/p&gt;&lt;/section&gt;&lt;section&gt;&lt;h3&gt;3. AI 编程工具继续向 Agent 与品牌整合演进&lt;a href=&quot;#3-ai-编程工具继续向-agent-与品牌整合演进&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;公开行业消息中，AI 编程产品继续围绕 Agent 工作流、终端与桌面端协同、第三方模型接入进行整合。不同工具的品牌归属和产品形态会持续调整，建议以各产品官方文档为准。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;关注点&lt;/strong&gt;：前端和全栈开发者需要关注的不只是“用 AI 生成代码”，还包括任务拆解、上下文组织、Prompt 迭代、调试重构、AI 代码审查与结果修正。&lt;/p&gt;&lt;/section&gt;&lt;/section&gt;
-&lt;section&gt;&lt;h2&gt;四、行业与资本动态&lt;a href=&quot;#四行业与资本动态&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;section&gt;&lt;h3&gt;1. AI 推理基础设施受到持续关注&lt;a href=&quot;#1-ai-推理基础设施受到持续关注&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;公开报道中，围绕 vLLM 生态的 Inferact 完成种子轮融资，融资额约 1.5 亿美元，估值约 8 亿美元；投资方包括 a16z、Lightspeed、Sequoia Capital、Altimeter Capital、Redpoint Ventures 和 ZhenFund 等。报道同时提到，公司使命是将 vLLM 发展为全球领先的 AI 推理引擎，降低推理成本并提升推理速度。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;关注点&lt;/strong&gt;：模型能力增长之外，推理成本、吞吐、稳定性和硬件利用率决定企业落地效果；推理基础设施仍是 AI 工程方向的重点赛道。&lt;/p&gt;&lt;/section&gt;&lt;section&gt;&lt;h3&gt;2. 模型路由与定价调整需要持续跟踪&lt;a href=&quot;#2-模型路由与定价调整需要持续跟踪&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;行业报道提到，部分 Google Gemini 模型在 12 月 1 日发生版本路由切换，部分 Gemini 4 模型 introductory price 到期后价格翻倍。涉及函数调用、thought_signature 校验、采样参数等行为变化时，调用方需要回归测试并固定经过验证的模型版本。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;关注点&lt;/strong&gt;：模型更新不再总是以显式公告出现；应用侧应记录模型版本、保留评测基线，并在 CI 中加入冒烟测试，避免路由或定价变化导致行为漂移。&lt;/p&gt;&lt;/section&gt;&lt;section&gt;&lt;h3&gt;3. 安全治理与开源透明度并行推进&lt;a href=&quot;#3-安全治理与开源透明度并行推进&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;Anthropic 相关报道显示，下一代模型预训练节奏被延后，部分员工转入安全团队；公司管理层同时提出前沿 AI 发展与监管原则相关讨论。开源侧则通过公开检查点、训练数据、代码和评测结果提升可复现性。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;关注点&lt;/strong&gt;：AI 行业同时在两条线上推进：一是模型安全、对齐和发布节奏；二是开源资源、训练过程和评测结果的透明化。开发者选型时可以同时评估模型能力、许可证、部署成本和可复现程度。&lt;/p&gt;&lt;/section&gt;&lt;/section&gt;
-&lt;section&gt;&lt;h2&gt;五、对开发者的可落地启示&lt;a href=&quot;#五对开发者的可落地启示&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;ol&gt;
-&lt;li&gt;&lt;strong&gt;前端 / 全栈学习主线不变&lt;/strong&gt;：JavaScript / TypeScript、主流框架、组件设计、状态管理、浏览器机制、性能优化和工程化仍是基础；AI 工具是协同放大器，不能替代基本功。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;重点练习 AI 代码审查&lt;/strong&gt;：拿到 AI 生成组件后，主动识别逻辑错误、性能陷阱、安全风险和规范问题，并说明优化取舍。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;关注模型接入工程实践&lt;/strong&gt;：记录模型版本、隔离实验结果、固定评测基线，避免模型静默切换导致线上行为漂移。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;开源选型先看许可证与部署成本&lt;/strong&gt;：嵌入模型、小模型和视觉矢量化模型适合本地评估；引入前确认许可证、硬件需求、数据来源和评测口径。&lt;/li&gt;
-&lt;/ol&gt;&lt;/section&gt;
-&lt;section&gt;&lt;h2&gt;六、信息来源&lt;a href=&quot;#六信息来源&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;序号&lt;/th&gt;&lt;th&gt;来源&lt;/th&gt;&lt;th&gt;标题 / 内容&lt;/th&gt;&lt;th&gt;主要贡献&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;1&lt;/td&gt;&lt;td&gt;AIHOT&lt;/td&gt;&lt;td&gt;《AI 日报：今日 AI 新闻与人工智能最新消息（12 月 1 日）》&lt;/td&gt;&lt;td&gt;Seed Audio 1.5、Clipstral、Olmicro、Claude Projects 等条目汇总&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;2&lt;/td&gt;&lt;td&gt;iCreat AI News&lt;/td&gt;&lt;td&gt;《AI Daily 2026-12-01》&lt;/td&gt;&lt;td&gt;Anthropic 模型节奏、Decido、GitHub Copilot 评审分层、产品整合等行业动态&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;3&lt;/td&gt;&lt;td&gt;The Neuron&lt;/td&gt;&lt;td&gt;《Everything That Happened in AI Today, December 1, 2026》&lt;/td&gt;&lt;td&gt;Anthropic 安全与发布节奏、产品更新、融资汇总&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;4&lt;/td&gt;&lt;td&gt;今日头条 / 上海证券报&lt;/td&gt;&lt;td&gt;《百度开源文心 Unlimited SVG 支持本地部署》&lt;/td&gt;&lt;td&gt;文心 Unlimited SVG 参数、SVG 输出能力与开源渠道&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;5&lt;/td&gt;&lt;td&gt;36氪&lt;/td&gt;&lt;td&gt;《vLLM Team Officially Launches Startup, Secures $150M in Financing》&lt;/td&gt;&lt;td&gt;Inferact 种子轮融资、估值、投资方与推理基础设施方向&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;6&lt;/td&gt;&lt;td&gt;DEV Community&lt;/td&gt;&lt;td&gt;《AI Daily Digest December 1, 2026》&lt;/td&gt;&lt;td&gt;Gemini 模型路由、定价调整与回归测试关注点&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;7&lt;/td&gt;&lt;td&gt;微博 / 贝壳财经、半导体投资联盟&lt;/td&gt;&lt;td&gt;Seed TTS 3.0、Ai2 Olmicro 公开动态&lt;/td&gt;&lt;td&gt;语音模型定价、语种 / 方言支持，Olmicro 训练产物与许可证补充&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;section&gt;&lt;h3&gt;完整 URL&lt;a href=&quot;#完整-url&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;&lt;ol&gt;
-&lt;li&gt;&lt;a href=&quot;https://aihot.news/daily&quot; target=&quot;_blank&quot;&gt;https://aihot.news/daily&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://icreat.ai/ai-news/daily/2026-12-01&quot; target=&quot;_blank&quot;&gt;https://icreat.ai/ai-news/daily/2026-12-01&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-1-2026/&quot; target=&quot;_blank&quot;&gt;https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-1-2026/&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;http://m.toutiao.com/group/7714217214462706191/&quot; target=&quot;_blank&quot;&gt;http://m.toutiao.com/group/7714217214462706191/&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://eu.36kr.com/en/p/3651294559003015&quot; target=&quot;_blank&quot;&gt;https://eu.36kr.com/en/p/3651294559003015&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://dev.to/hiroki-ii-ai/ai-daily-digest-december-1-2026-anthropic-hits-the-brakes-openai-proposes-a-superintelligence-3oj4&quot; target=&quot;_blank&quot;&gt;https://dev.to/hiroki-ii-ai/ai-daily-digest-december-1-2026-anthropic-hits-the-brakes-openai-proposes-a-superintelligence-3oj4&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://m.weibo.cn/detail/5371321114429357&quot; target=&quot;_blank&quot;&gt;https://m.weibo.cn/detail/5371321114429357&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://m.weibo.cn/detail/5371318150370627&quot; target=&quot;_blank&quot;&gt;https://m.weibo.cn/detail/5371318150370627&lt;/a&gt;&lt;/li&gt;
-&lt;/ol&gt;&lt;blockquote&gt;&lt;p&gt;说明：本期未添加本地配图。现有公开报道图片多为社交平台截图或厂商配图，版权与二次使用口径不统一；为避免在博客仓库中引入来源不明的图片资源，文章先以文字条目和来源链接呈现。后续若需要配图，可使用可自由使用的图标 / 示意图，并在文章中注明图片来源与许可证。&lt;/p&gt;&lt;/blockquote&gt;&lt;/section&gt;&lt;/section&gt;</content:encoded></item><item><title>BOSS直聘——如何打招呼</title><link>https://kakue.top/posts/experience/greeting/</link><guid isPermaLink="true">https://kakue.top/posts/experience/greeting/</guid><description>一篇告诉你如何在BOSS直聘打招呼文章</description><pubDate>Mon, 27 Jul 2026 00:00:00 GMT</pubDate><content:encoded>&lt;section&gt;&lt;h2&gt;一、竞争环境&lt;a href=&quot;#一竞争环境&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;section&gt;&lt;h3&gt;1.1 真实数据&lt;a href=&quot;#11-真实数据&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
+&lt;/ul&gt;&lt;/section&gt;&lt;/section&gt;</content:encoded></item><item><title>BOSS直聘——如何打招呼</title><link>https://kakue.top/posts/experience/greeting/</link><guid isPermaLink="true">https://kakue.top/posts/experience/greeting/</guid><description>一篇告诉你如何在BOSS直聘打招呼文章</description><pubDate>Mon, 27 Jul 2026 00:00:00 GMT</pubDate><content:encoded>&lt;section&gt;&lt;h2&gt;一、竞争环境&lt;a href=&quot;#一竞争环境&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;section&gt;&lt;h3&gt;1.1 真实数据&lt;a href=&quot;#11-真实数据&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
 
 
 
