@@ -1,4 +1,5 @@
 ---
+
 title: AI 常用提示词
 published: 2026-06-13
 pinned: true
@@ -80,9 +81,9 @@ draft: false
 ### 辅助做笔记
 
 可以让豆包将图片转换为自己做笔记软件的格式
+
 ```Plain Text
 提取文本，将图片内容转换成 markdown/纯文本 格式
 ```
 
 ### 提高办公效率
-

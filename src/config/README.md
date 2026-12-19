@@ -32,14 +32,16 @@ src/config/
 ## 🚀 使用方式
 
 ### 推荐：使用配置索引（统一导入）
+
 ```typescript
-import { siteConfig, profileConfig } from '../config';
+import { siteConfig, profileConfig } from "../config";
 ```
 
 ### 直接导入单个配置
+
 ```typescript
-import { siteConfig } from '../config/siteConfig';
-import { profileConfig } from '../config/profileConfig';
+import { siteConfig } from "../config/siteConfig";
+import { profileConfig } from "../config/profileConfig";
 ```
 
 ## 📋 配置文件列表
@@ -63,5 +65,5 @@ import { profileConfig } from '../config/profileConfig';
 - `sponsorConfig.ts` - 赞助配置（赞助方式、二维码等）
 - `coverImageConfig.ts` - 封面图配置（随机封面图列表等）
 
-
+```
 ```

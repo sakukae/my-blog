@@ -1,4 +1,5 @@
 ---
+
 title: Magpie 使用指南：把付费订阅池化，供任意 AI Agent 调用
 published: 2026-12-18
 image: ../images/AI/magpie/agents-zh-light.png
@@ -113,13 +114,13 @@ Magpie 会读取各 Agent 已登录的订阅（如 Claude、ChatGPT/Codex、GitH
 
 **路由分组（Routing Group）** 是把多个模型或账号合并成一个整体供 Agent 选择，例如 `group/daily-coding`。网关在成员之间分发请求，并按策略选择：
 
-| 策略 | 行为 |
-| --- | --- |
-| `smart` | 在仍有额度的订阅中，优先选择最近重置的那个，减少额度浪费 |
-| `order` | 按顺序使用，第一个无法应答再切下一个 |
-| `rotate` | 每轮换到下一个成员 |
-| `usage` | 优先使用累计调用最少的成员 |
-| `pace` | 优先选择本周单位小时剩余额度最充裕的账号 |
+| 策略     | 行为                                                     |
+| -------- | -------------------------------------------------------- |
+| `smart`  | 在仍有额度的订阅中，优先选择最近重置的那个，减少额度浪费 |
+| `order`  | 按顺序使用，第一个无法应答再切下一个                     |
+| `rotate` | 每轮换到下一个成员                                       |
+| `usage`  | 优先使用累计调用最少的成员                               |
+| `pace`   | 优先选择本周单位小时剩余额度最充裕的账号                 |
 
 同一个供应商有多个账号时，配额耗尽会自动轮换到下一个；分组内部还可以嵌套分组。一次对话在供应商缓存值得保留的前提下，会继续由应答它的那个账号处理。
 
@@ -167,20 +168,20 @@ Usage 页面汇总 Token、缓存读写、推理调用、成本与订阅配额�
 
 ## 六、常用命令速查
 
-| 命令 | 作用 |
-| --- | --- |
-| `magpie provider add <id> <key>` | 添加预设供应商或自定义供应商 |
-| `magpie claude <provider/model>` | 为 Claude Code 指定模型 |
-| `magpie codex <provider/model>` | 为 Codex 指定模型 |
-| `magpie group add "<name>" models=… routing=smart` | 创建路由分组并指定策略 |
-| `magpie claude group/<name>` | 让 Claude Code 使用某个分组 |
-| `magpie save <name>` / `magpie use <name>` | 保存 / 切换 Profile 快照 |
-| `magpie quota` | 查看各计划与 Key 的剩余额度 |
-| `magpie settings set theme dark` | 从终端修改设置项 |
-| `magpie plugin add <pkg>` | 安装插件或网关中间件 |
-| `magpie plugin login <name>` | 走插件自带的登录流程 |
+| 命令                                                | 作用                                     |
+| --------------------------------------------------- | ---------------------------------------- |
+| `magpie provider add <id> <key>`                    | 添加预设供应商或自定义供应商             |
+| `magpie claude <provider/model>`                    | 为 Claude Code 指定模型                  |
+| `magpie codex <provider/model>`                     | 为 Codex 指定模型                        |
+| `magpie group add "<name>" models=… routing=smart`  | 创建路由分组并指定策略                   |
+| `magpie claude group/<name>`                        | 让 Claude Code 使用某个分组              |
+| `magpie save <name>` / `magpie use <name>`          | 保存 / 切换 Profile 快照                 |
+| `magpie quota`                                      | 查看各计划与 Key 的剩余额度              |
+| `magpie settings set theme dark`                    | 从终端修改设置项                         |
+| `magpie plugin add <pkg>`                           | 安装插件或网关中间件                     |
+| `magpie plugin login <name>`                        | 走插件自带的登录流程                     |
 | `magpie tool generate_image "<prompt>" -o hero.png` | 直接调用 Magpie 的图像 / 视觉 / 搜索工具 |
-| `magpie tui` | 在终端打开完整界面 |
+| `magpie tui`                                        | 在终端打开完整界面                       |
 
 隐私相关开关：
 
@@ -201,23 +202,23 @@ MAGPIE_NO_ACCOUNTS=1 magpie
 
 2026-12-18 从 GitHub 仓库页面抓取的公开数据：
 
-| 仓库 | Star 数 | 创建时间 |
-| --- | --- | --- |
-| [yetone/magpie](https://github.com/yetone/magpie) | 50,089 | 2026-09-23 |
+| 仓库                                                            | Star 数 | 创建时间   |
+| --------------------------------------------------------------- | ------- | ---------- |
+| [yetone/magpie](https://github.com/yetone/magpie)               | 50,089  | 2026-09-23 |
 | [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | 162,306 | 2025-08-04 |
 
 按 Star 总量计算，**Magpie 目前并没有超过 CC Switch**；CC Switch 上线更早、积累的 Star 更多。Magpie 的特点是上线约三个月即达到 5 万 Star，增长斜率陡峭，社区讨论集中在“本地网关池化”这条路线上。Star 数会随时间变化，引用时请以仓库页面当日数据为准。
 
 ### 核心差异
 
-| 维度 | CC Switch | Magpie |
-| --- | --- | --- |
-| 核心定位 | 桌面端配置管理台：把供应商 Key 和 Endpoint 写进各 Agent 的配置文件，点按钮切换 | 本机网关：所有 Agent 连接同一网关，由网关按模型、分组和策略路由上游 |
-| 请求路径 | Direct 模式下 Agent 直连供应商；后续版本提供本地路由与聚合模式 | 请求统一经过 `127.0.0.1:3425`，网关在 OpenAI / Anthropic / Gemini 协议之间互译 |
-| 订阅复用 | 以单个工具内的供应商配置切换为主 | 跨 Agent 池化订阅与账号，配额耗尽自动故障转移 |
-| 扩展方式 | 管理 MCP、Skills、Prompts 与会话 | 插件 + 网关中间件（请求改写、流式事件、响应钩子） |
-| 成本与隐私 | 用量统计；配置与 Key 存本地 SQLite | 用量成本与配额窗口视图；端上脱敏 + 可审计的 Masking 记录 |
-| 适合人群 | 主要在少量 CLI 之间切换供应商，偏好图形界面改配置 | 同时使用多个 Agent、多个订阅或多个账号，需要统一路由和资源池化 |
+| 维度       | CC Switch                                                                      | Magpie                                                                         |
+| ---------- | ------------------------------------------------------------------------------ | ------------------------------------------------------------------------------ |
+| 核心定位   | 桌面端配置管理台：把供应商 Key 和 Endpoint 写进各 Agent 的配置文件，点按钮切换 | 本机网关：所有 Agent 连接同一网关，由网关按模型、分组和策略路由上游            |
+| 请求路径   | Direct 模式下 Agent 直连供应商；后续版本提供本地路由与聚合模式                 | 请求统一经过 `127.0.0.1:3425`，网关在 OpenAI / Anthropic / Gemini 协议之间互译 |
+| 订阅复用   | 以单个工具内的供应商配置切换为主                                               | 跨 Agent 池化订阅与账号，配额耗尽自动故障转移                                  |
+| 扩展方式   | 管理 MCP、Skills、Prompts 与会话                                               | 插件 + 网关中间件（请求改写、流式事件、响应钩子）                              |
+| 成本与隐私 | 用量统计；配置与 Key 存本地 SQLite                                             | 用量成本与配额窗口视图；端上脱敏 + 可审计的 Masking 记录                       |
+| 适合人群   | 主要在少量 CLI 之间切换供应商，偏好图形界面改配置                              | 同时使用多个 Agent、多个订阅或多个账号，需要统一路由和资源池化                 |
 
 ### Magpie 热度走高的主要原因
 

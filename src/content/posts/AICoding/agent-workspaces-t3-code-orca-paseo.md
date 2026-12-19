@@ -1,4 +1,5 @@
 ---
+
 title: T3 Code、Orca、Paseo 对比：三种 AI 编程 Agent 工作台怎么选
 published: 2026-12-19
 image: ../images/AI/agent-clients/overview-zh-light.png
@@ -71,17 +72,17 @@ README 列出的 Provider 包括 Claude Code、Codex、Copilot、OpenCode、Pi�
 
 ## 四、核心对比表
 
-| 维度 | T3 Code | Orca | Paseo |
-| --- | --- | --- | --- |
-| 核心定位 | Agent 控制平面，强调轻快界面与 Git 流程 | 并行 Agent 开发环境，强调多任务工作区与团队集成 | Daemon 架构的多端工作台，强调自托管、隐私和可编程 |
-| 开源许可 | MIT；商标、名称和图标不随源码许可开放 | MIT | Apache-2.0 |
-| 客户端 | 桌面、Web、iOS、Android | 桌面、iOS、Android；手机端偏远程控制 | 桌面、iOS、Android、Web、CLI |
-| Agent 接入 | Claude Code、Codex、OpenCode、Grok Build、Antigravity、Kiro、Pi、Muse Code、fx、ACP Agent 等 | Claude Code、Codex、Grok、Cursor、Copilot、OpenCode、Pi、Antigravity、DeepSeek Harness 等 CLI | Claude Code、Codex、Copilot、OpenCode、Pi、Antigravity、Muse Code 等 |
-| 并行隔离 | 线程可使用独立 Worktree | 每个任务独立 Worktree，Worker 并行运行 | 多个 Agent 各自运行在独立 Worktree |
-| 远程访问 | 局域网、Tailscale、T3 Connect | 本地机器、Remote Orca Server、SSH 主机、云端 VM | 可选端到端加密 Relay；也支持直连 TCP、Tailscale、VPN |
-| 自动化与协作 | 线程内模型切换、任务转交、Diff 与一键 PR | Slack / Linear / GitHub Bot、定时自动化、CLI、远程运行环境 | CLI、TypeScript SDK、Docker、插件、跨客户端编排 |
-| 隐私策略 | 以官方 README 和远程访问文档为准 | 提供匿名用量数据，可在隐私与遥测文档中查看退出方式 | 明确无遥测、无追踪、不强制登录 |
-| 最适合 | 速度优先、Git 流程紧凑、常用 Claude Code / Codex | 多任务并行、团队工具链集成、远程 Agent 编排 | 自托管、隐私优先、需要 CLI / SDK 脚本化 |
+| 维度         | T3 Code                                                                                      | Orca                                                                                          | Paseo                                                                |
+| ------------ | -------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- | -------------------------------------------------------------------- |
+| 核心定位     | Agent 控制平面，强调轻快界面与 Git 流程                                                      | 并行 Agent 开发环境，强调多任务工作区与团队集成                                               | Daemon 架构的多端工作台，强调自托管、隐私和可编程                    |
+| 开源许可     | MIT；商标、名称和图标不随源码许可开放                                                        | MIT                                                                                           | Apache-2.0                                                           |
+| 客户端       | 桌面、Web、iOS、Android                                                                      | 桌面、iOS、Android；手机端偏远程控制                                                          | 桌面、iOS、Android、Web、CLI                                         |
+| Agent 接入   | Claude Code、Codex、OpenCode、Grok Build、Antigravity、Kiro、Pi、Muse Code、fx、ACP Agent 等 | Claude Code、Codex、Grok、Cursor、Copilot、OpenCode、Pi、Antigravity、DeepSeek Harness 等 CLI | Claude Code、Codex、Copilot、OpenCode、Pi、Antigravity、Muse Code 等 |
+| 并行隔离     | 线程可使用独立 Worktree                                                                      | 每个任务独立 Worktree，Worker 并行运行                                                        | 多个 Agent 各自运行在独立 Worktree                                   |
+| 远程访问     | 局域网、Tailscale、T3 Connect                                                                | 本地机器、Remote Orca Server、SSH 主机、云端 VM                                               | 可选端到端加密 Relay；也支持直连 TCP、Tailscale、VPN                 |
+| 自动化与协作 | 线程内模型切换、任务转交、Diff 与一键 PR                                                     | Slack / Linear / GitHub Bot、定时自动化、CLI、远程运行环境                                    | CLI、TypeScript SDK、Docker、插件、跨客户端编排                      |
+| 隐私策略     | 以官方 README 和远程访问文档为准                                                             | 提供匿名用量数据，可在隐私与遥测文档中查看退出方式                                            | 明确无遥测、无追踪、不强制登录                                       |
+| 最适合       | 速度优先、Git 流程紧凑、常用 Claude Code / Codex                                             | 多任务并行、团队工具链集成、远程 Agent 编排                                                   | 自托管、隐私优先、需要 CLI / SDK 脚本化                              |
 
 ## 五、关键维度拆解
 
