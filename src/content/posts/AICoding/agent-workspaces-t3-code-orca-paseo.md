@@ -4,7 +4,7 @@ title: T3 Code、Orca、Paseo 对比：三种 AI 编程 Agent 工作台怎么选
 published: 2026-12-19
 image: ../images/AI/agent-clients/overview-zh-light.png
 description: T3 Code、Orca、Paseo 都是运行本机 CLI Agent 的开源工作台；本文对比三者定位、客户端、Git Worktree、远程访问、团队自动化、隐私策略与适用场景，帮助按工作流选择。
-tags: [AI Coding, T3 Code, Orca, Paseo, Claude Code, Codex, Agent 工作台, Git Worktree, 开源工具]
+tags: [AI Coding, T3 Code, Orca, Paseo, Agent 工作台, Git Worktree, 开源工具]
 category: AI
 draft: false
 pinned: true
