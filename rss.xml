@@ -1,4 +1,80 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Kaku</title><description>Kaku site</description><link>https://kakue.top/</link><templateTheme>Firefly</templateTheme><templateThemeVersion>6.10.7</templateThemeVersion><templateThemeUrl>https://github.com/CuteLeaf/Firefly</templateThemeUrl><lastBuildDate>2026年12月19日 01:11:38</lastBuildDate><item><title>Magpie 使用指南：把付费订阅池化，供任意 AI Agent 调用</title><link>https://kakue.top/posts/aicoding/magpie/</link><guid isPermaLink="true">https://kakue.top/posts/aicoding/magpie/</guid><description>Magpie 是运行在本机的 LLM 网关与桌面应用，把 Claude、ChatGPT、Copilot、GLM、Kimi 等订阅和 API Key 统一池化，供 Claude Code、Codex、Gemini CLI、OpenCode 等 Agent 共享调用；本文介绍安装上手、核心亮点、常用命令，以及它与 CC Switch 的定位差异和热度观察。</description><pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate><content:encoded>&lt;section&gt;&lt;h2&gt;一、Magpie 解决什么问题&lt;a href=&quot;#一magpie-解决什么问题&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;同时用多个 AI 编程 Agent 时，常见的痛点是：&lt;/p&gt;&lt;ul&gt;
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Kaku</title><description>Kaku site</description><link>https://kakue.top/</link><templateTheme>Firefly</templateTheme><templateThemeVersion>6.10.7</templateThemeVersion><templateThemeUrl>https://github.com/CuteLeaf/Firefly</templateThemeUrl><lastBuildDate>2026年12月19日 08:01:36</lastBuildDate><item><title>AI 行业日报（2026-12-19）</title><link>https://kakue.top/posts/daily/2026-12-19-ai-daily/</link><guid isPermaLink="true">https://kakue.top/posts/daily/2026-12-19-ai-daily/</guid><description>2026 年 12 月 18 日至 19 日 AI 行业动态整理，覆盖 Google Gemini Helium 高效率工作负载模型、OpenAI GPT-Live-1.2 全双工实时视频语音模型、Anthropic 推迟下一前沿基础模型预训练并设置能力研究等待期、OpenAI 首份公共利益影响力报告、Vertical 1500 万美元自主工程 Agent 融资、KIME 580 万欧元 AI 搜索 Agent 操作系统融资，以及 Outcome1AI 135 万欧元受治理企业 Agent 融资，并附信息来源。</description><pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate><content:encoded>&lt;blockquote&gt;&lt;p&gt;本期整理 2026 年 12 月 18 日至 19 日公开报道的 AI 行业动态，分为模型与开源、产品与工具、行业与资本、开发者启示四个部分。条目以公开来源为准；模型成本、速度、评测分数、客户数量与融资金额均来自官方公告或原始报道，厂商内部基准与客户测试需在自有任务上复测；融资条目的客户 traction、估值与收入口径以公司后续披露为准。本期未检索到过去 24 小时内新公开权重的基础模型发布。&lt;/p&gt;&lt;/blockquote&gt;
+&lt;section&gt;&lt;h2&gt;一、今日概览&lt;a href=&quot;#一今日概览&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;模型与开源&lt;/strong&gt;：Google 发布面向高并发、高效率工作负载的 Gemini Helium，主打更低延迟、成本与输出 token 消耗；OpenAI 推出支持全双工实时视频的语音模型 GPT-Live-1.2，可同时听、说、看；Anthropic 在风险更新中推迟下一前沿基础模型预训练至少六周，并为新前沿模型进入能力研究设置 14 天等待期。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;产品与工具&lt;/strong&gt;：OpenAI 发布重组后首份公共利益影响力报告，披露产品周活跃用户超过 12 亿，覆盖 180 个国家和地区、近 150 种语言，超过九成周活用户使用免费方案。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;行业与资本&lt;/strong&gt;：自主工程 Agent 公司 Vertical 完成 1500 万美元种子轮；AI 搜索 Agent 操作系统 KIME 完成 580 万欧元种子轮；罗马尼亚受治理企业 Agent 平台 Outcome1AI 完成 135 万欧元种子轮。资金继续流向垂直工作流、多 Agent 协调、AI 搜索可见性与企业权限审计方向。&lt;/li&gt;
+&lt;/ul&gt;&lt;/section&gt;
+&lt;section&gt;&lt;h2&gt;二、模型与开源动态&lt;a href=&quot;#二模型与开源动态&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;section&gt;&lt;h3&gt;1. Google 发布 Gemini Helium：面向高并发编码、多步骤工作流与并行子 Agent&lt;a href=&quot;#1-google-发布-gemini-helium面向高并发编码多步骤工作流与并行子-agent&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;12 月 18 日，Google 在 The Keyword 发布 Gemini Helium，定位为面向速度、效率和高容量任务的新模型，可用于复杂编码、多步骤业务工作流和日常任务。官方称，与 Gemini Hydrogen 相比，Helium 在默认思考设置下达到 Hydrogen 的最高智能水平，同时输出 token 消耗减少超过 40%；内部实时编码测试中，中等思考层级的估计成本降低 20%–30%，xhigh 层级编码轮次最快可快至两倍。&lt;/p&gt;&lt;p&gt;官方公布的 API 价格为每百万输入 token 1.50 美元、每百万输出 token 7.50 美元，上下文窗口为 100 万 token。模型已在 Gemini API、Google AI Studio、Google Antigravity、Gemini for business、Gemini App，以及 Google AI Pro / Ultra 订阅者可用的 Search AI Mode 等渠道陆续上线。上述成本与速度结果包含 Google 内部测试口径，选型时应结合自身代码库、任务类型和延迟要求复测。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;关注点&lt;/strong&gt;：高效率“工作负载模型”正在成为前端路由层的重要选项：重复性编码、文档整理、并行子 Agent 等任务交给成本更低、响应更快的模型，复杂推理再升级到旗舰模型；工程上需要把模型选择、上下文缓存、token 预算和失败重试做成可观测的路由策略。&lt;/p&gt;&lt;/section&gt;&lt;section&gt;&lt;h3&gt;2. OpenAI 发布 GPT-Live-1.2：语音模型扩展到全双工实时视频，可同时听、说、看&lt;a href=&quot;#2-openai-发布-gpt-live-12语音模型扩展到全双工实时视频可同时听说看&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;12 月 18 日，OpenAI 推出 GPT-Live-1.2，官方称这是其迄今最智能、声音最自然的语音模型，并原生支持全双工视频。模型在语音对话期间持续处理用户语音以及摄像头或手机共享屏幕的视频帧，同时判断何时开口，并把更复杂的推理任务委派给 OpenAI 前沿模型。&lt;/p&gt;&lt;p&gt;摄像头仅在用户开启实时视频并询问周围内容时激活；用户也可以共享手机屏幕，讨论表单、设置页或陌生应用的操作。Plus、Pro、Business、Enterprise 用户在 ChatGPT、Codex 和 dot 通话中默认使用 GPT-Live-1.2；Free 和 Go 用户默认使用 GPT-Live-1.2 Quip。新版带来 15 种声音，ChatGPT 合计提供覆盖 11 种语言的 41 种声音；开发者可在 OpenAI API 中使用全双工视频能力，并通过 &lt;code&gt;speech_eagerness&lt;/code&gt; 参数调节模型接话时机。实时视频仍可能错过快速动作、误读小字，或错误报告已完成步骤。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;关注点&lt;/strong&gt;：实时多模态 Agent 的工程边界正在从“语音识别 + 文本回复”扩展到“语音、屏幕、视觉帧和工具操作”的同步链路；产品设计需要明确摄像头/屏幕输入的授权状态、会话上下文留存、视觉误识别兜底，以及打断、补话和人工接管时机。&lt;/p&gt;&lt;/section&gt;&lt;section&gt;&lt;h3&gt;3. Anthropic 推迟下一前沿基础模型预训练至少六周，并为能力研究设置 14 天等待期&lt;a href=&quot;#3-anthropic-推迟下一前沿基础模型预训练至少六周并为能力研究设置-14-天等待期&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;Anthropic 在 2026 年 12 月 AI R&amp;amp;D Risk Update 中披露，按年内原定训练路线，公司本应已经开始训练一个预期带来显著能力提升的新前沿基础模型；目前选择将该预训练运行推迟至少六周，从 2026 年 11 月推迟到 2027 年 1 月，主要用于加强模型权重保护措施并推进对齐工作；如果 1 月进展未达预期，推迟可能进一步延长。&lt;/p&gt;&lt;p&gt;报告同时说明，小规模研发、次前沿或实验性预训练运行，以及现有基础模型的后训练并未暂停；Anthropic 实验性采用一项政策：每个达到能力前沿的新模型训练完成后的前 14 天，不用于改进未来前沿 AI 模型能力的研究，但可用于安全、对齐和其他安全工作。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;关注点&lt;/strong&gt;：前沿模型治理正在把“权重安全、对齐进度、能力自改进等待期”纳入训练路线本身；对构建内部 Agent 或模型流水线的团队而言，类似的发布闸门应包括权限隔离、评测记录、风险分级和模型用途限制，而不只在产品上线前做一次审查。&lt;/p&gt;&lt;/section&gt;&lt;/section&gt;
+&lt;section&gt;&lt;h2&gt;三、产品与工具动态&lt;a href=&quot;#三产品与工具动态&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;section&gt;&lt;h3&gt;1. OpenAI 发布首份公共利益影响力报告：周活超过 12 亿，九成以上用户使用免费方案&lt;a href=&quot;#1-openai-发布首份公共利益影响力报告周活超过-12-亿九成以上用户使用免费方案&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;OpenAI 发布 2026 Public Benefit Impact Report，这是 2025 年资本重组后、OpenAI Group PBC 由非营利 OpenAI Foundation 控制结构下的首份年度影响力报告。报告围绕四个目标组织进展：推动 AI 前沿服务人类、广泛分发 AI 收益、保护用户并保留人类控制、负责任增长；OpenAI 表示计划每年发布该报告。&lt;/p&gt;&lt;p&gt;报告披露，截至 2026 年 10 月，OpenAI 产品每周活跃用户超过 12 亿；截至 2026 年 9 月，用户分布在 180 个国家和地区、接近 150 种语言，超过九成周活用户免费使用产品；另有超过 3 亿用户每周向 ChatGPT 提出健康相关问题。用户规模、健康咨询频率等数据为 OpenAI 自报口径，具体统计边界以报告原文为准。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;关注点&lt;/strong&gt;：消费级 AI 已经进入大规模公共服务场景，健康、教育、商业决策等高频查询对可靠性、隐私和青少年保护提出更高要求；应用开发者接入通用模型时，应把高风险问题的免责说明、信息来源、人工复核路径和用户数据留存策略作为产品必备项。&lt;/p&gt;&lt;/section&gt;&lt;/section&gt;
+&lt;section&gt;&lt;h2&gt;四、行业与资本动态&lt;a href=&quot;#四行业与资本动态&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;section&gt;&lt;h3&gt;1. Vertical 完成 1500 万美元种子轮：面向航空航天、防务、核能与机器人的自主工程 Agent&lt;a href=&quot;#1-vertical-完成-1500-万美元种子轮面向航空航天防务核能与机器人的自主工程-agent&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;12 月 17 日，伦敦 AI 实验室 Vertical 走出隐身模式，宣布完成 1500 万美元种子轮，由 Founders Fund 与 Creandum 领投，Gigascale Capital、Hedosophia、House Capital、Liquid 2 Ventures 和 Seven Stars 参与。公司定位为自主工程 Agent：承接完整工程目标，从初始设计、仿真环境搭建到结果分析和设计迭代，在工程师现有软件环境中持续运行，并依据物理定律校验结果、支持仿真重跑。&lt;/p&gt;&lt;p&gt;Vertical 称首发客户分布于欧洲和美国，覆盖航空航天、防务、太空、聚变与裂变领域，五家客户合计估值超过 150 亿美元；公司还与约 200 家工程设计伙伴合作，任务包括优化无人机气动外形、评估卫星结构承受发射载荷的稳定性、分析先进核反应堆安全，以及改善电池和制动器热性能。创始团队为 Peter Dolan、Gaëtan Didier 和 David Khosid；Didier 曾任 Aston Martin F1 计算流体力学负责人，Khosid 为前 Google DeepMind 研究员。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;关注点&lt;/strong&gt;：物理世界 Agent 的核心不是生成一段代码，而是在仿真、约束、验证和人类决策之间形成闭环；这类系统需要记录仿真版本、输入参数、校验结果、设计变更和回滚路径，确保 Agent 输出可以被工程师复核。&lt;/p&gt;&lt;/section&gt;&lt;section&gt;&lt;h3&gt;2. KIME 完成 580 万欧元种子轮：做多模型与 AI 助手推荐场景的品牌可见性执行系统&lt;a href=&quot;#2-kime-完成-580-万欧元种子轮做多模型与-ai-助手推荐场景的品牌可见性执行系统&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;12 月 17 日，哥本哈根与斯德哥尔摩 AI 公司 KIME 宣布完成 580 万欧元种子轮，由 Seed Capital 领投，现有投资方 PSV Tech、Nordic Makers 以及 King 创始人 Riccardo Zacconi 等欧洲天使投资人、一组美国资深金融高管参与。KIME 自称面向 AI 搜索的 Agentic Operating System，处理商业范式 Business-to-Agent（B2A）：AI Agent 越来越多地代替人类发现、评估、推荐并完成交易。&lt;/p&gt;&lt;p&gt;平台分析 ChatGPT、Claude、Gemini 等模型和界面如何评估、描述并推荐行业品牌；其 Agentic Workforce Execution（AWX）层把可见性洞察转化为规模化执行，覆盖自然 AI 搜索结果优化和 AI 广告。公司称自 2025 年秋季商业化以来，已在 25 个以上国家签下 B2B 与 B2C 客户。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;关注点&lt;/strong&gt;：当用户先问 AI 助手“选什么产品”，品牌竞争对象从搜索排名扩展到模型回答、引用来源和推荐理由；网站和内容团队需要关注 Agent 可理解的结构化信息、来源引用与评价口径，同时应清楚区分自然优化、付费广告和 Agent 自动执行动作的披露边界。&lt;/p&gt;&lt;/section&gt;&lt;section&gt;&lt;h3&gt;3. Outcome1AI 完成 135 万欧元种子轮：为欧洲企业提供受监督的“数字员工”Agent&lt;a href=&quot;#3-outcome1ai-完成-135-万欧元种子轮为欧洲企业提供受监督的数字员工agent&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;12 月 18 日，布加勒斯特 AI 创业公司 Outcome1AI 宣布完成 135 万欧元投资：Catalyst Romania 出资 100 万欧元领投，BCR Seed Starter Romania 出资 35 万欧元。公司构建被称为 “Digital Employees” 的 AI Agent，面向明确运营角色，在人类监督下通过企业现有系统执行任务。&lt;/p&gt;&lt;p&gt;产品定位区别于聊天机器人或通用 Copilot：Agent 接收工作、遵循业务流程、使用经审批系统，并在需要时升级任务；平台提供基于角色的访问控制、可追溯动作和人工监督，强调隐私、安全与合规。公司称已与罗马尼亚中型和大型企业签订合同，本轮资金将用于平台开发、技术与商业团队扩张以及其他欧洲市场拓展。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;关注点&lt;/strong&gt;：企业 Agent 融资重点正在从“模型能力演示”转向权限、审计、流程接入和合规交付；接入企业系统前，应先定义角色权限、可操作工具、审批节点、失败升级路径、动作日志和数据边界。&lt;/p&gt;&lt;/section&gt;&lt;/section&gt;
+&lt;section&gt;&lt;h2&gt;五、对开发者的可落地启示&lt;a href=&quot;#五对开发者的可落地启示&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;按任务复杂度做模型路由&lt;/strong&gt;：高重复、高并发的编码整理、草稿生成和并行子任务可优先使用高效率模型；复杂架构决策、疑难排查和长链路规划再调用旗舰模型。路由层需要记录模型版本、输入输出长度、成本、延迟和用户反馈。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;实时多模态 Agent 先设计授权与兜底&lt;/strong&gt;：摄像头、屏幕共享和视觉帧输入必须有明确开启状态与退出机制；语音接话节奏、视觉误识别、屏幕遮挡和工具操作错误都需要可回退到人工或纯文本模式。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;把 Agent 治理做成运行时组件&lt;/strong&gt;：企业或工程 Agent 应具备角色权限、预算上限、动作追溯、仿真或规则校验、人工升级点；审计日志不能只记录最终结论，还要保留工具调用、参数、变更和复核结果。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;关注 AI 搜索场景下的内容可见性&lt;/strong&gt;：面向 Agent 查询优化时，页面应清楚说明产品、适用场景、限制条件和可引用事实；品牌推荐监控需区分自然来源、付费合作与 Agent 自动执行动作，避免透明度不足。&lt;/li&gt;
+&lt;/ol&gt;&lt;/section&gt;
+&lt;section&gt;&lt;h2&gt;六、信息来源&lt;a href=&quot;#六信息来源&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;序号&lt;/th&gt;&lt;th&gt;来源&lt;/th&gt;&lt;th&gt;标题 / 内容&lt;/th&gt;&lt;th&gt;主要贡献&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;1&lt;/td&gt;&lt;td&gt;Google The Keyword&lt;/td&gt;&lt;td&gt;Introducing Gemini Helium: fast AI for high-volume workloads&lt;/td&gt;&lt;td&gt;Helium 定位、相对 Hydrogen 的输出 token 变化、内部编码成本与速度测试、API 价格、上下文窗口和上线渠道&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;2&lt;/td&gt;&lt;td&gt;OpenAI&lt;/td&gt;&lt;td&gt;Introducing GPT-Live-1.2 with full-duplex video&lt;/td&gt;&lt;td&gt;全双工视频能力、摄像头与屏幕共享边界、用户分层可用性、声音数量、API 能力与接话参数&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;3&lt;/td&gt;&lt;td&gt;Anthropic&lt;/td&gt;&lt;td&gt;AI R&amp;amp;D Risk Update: December 2026&lt;/td&gt;&lt;td&gt;下一前沿基础模型预训练推迟、未暂停的研发类型、新模型能力研究 14 天等待期&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;4&lt;/td&gt;&lt;td&gt;OpenAI&lt;/td&gt;&lt;td&gt;OpenAI Public Benefit Impact Report 2026&lt;/td&gt;&lt;td&gt;首份 PBC 结构年度报告、12 亿周活、国家地区与语言覆盖、免费使用比例、健康咨询规模和四项报告目标&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;5&lt;/td&gt;&lt;td&gt;Tech.eu&lt;/td&gt;&lt;td&gt;Formula 1 and DeepMind veterans launch Vertical with $15M to build an autonomous engineer&lt;/td&gt;&lt;td&gt;Vertical 融资金额、领投与参投方、自主工程 Agent 工作方式、行业客户与设计伙伴、创始团队背景&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;6&lt;/td&gt;&lt;td&gt;Tech.eu&lt;/td&gt;&lt;td&gt;KIME raises €5.8M to help companies market to AI agents&lt;/td&gt;&lt;td&gt;KIME 融资金额、领投与参投方、AI 搜索 Agent 操作系统定位、AWX 执行层、客户覆盖国家&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;7&lt;/td&gt;&lt;td&gt;Startup.eu&lt;/td&gt;&lt;td&gt;Romanian AI startup Outcome1AI raises €1.35 million from Catalyst Romania and BCR Seed Starter&lt;/td&gt;&lt;td&gt;Outcome1AI 融资金额与投资方、数字员工定位、企业系统接入方式、角色权限、动作追溯与人工监督&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;section&gt;&lt;h3&gt;完整 URL&lt;a href=&quot;#完整-url&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;&lt;ol&gt;
+&lt;li&gt;&lt;a href=&quot;https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/&quot; target=&quot;_blank&quot;&gt;https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://openai.com/index/introducing-gpt-live-1-2/&quot; target=&quot;_blank&quot;&gt;https://openai.com/index/introducing-gpt-live-1-2/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://www.anthropic.com/dec-2026-aird-risk-update&quot; target=&quot;_blank&quot;&gt;https://www.anthropic.com/dec-2026-aird-risk-update&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;http://www.shturl.cc/254e910f66b91d958732fa8ffaf0d19d&quot; target=&quot;_blank&quot;&gt;http://www.shturl.cc/254e910f66b91d958732fa8ffaf0d19d&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://tech.eu/2026/12/17/formula-1-and-deepmind-veterans-launch-vertical-with-15m-to-build-an-autonomous-engineer/&quot; target=&quot;_blank&quot;&gt;https://tech.eu/2026/12/17/formula-1-and-deepmind-veterans-launch-vertical-with-15m-to-build-an-autonomous-engineer/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://tech.eu/2026/12/17/kime-raises-eur58m-to-help-companies-market-to-ai-agents/&quot; target=&quot;_blank&quot;&gt;https://tech.eu/2026/12/17/kime-raises-eur58m-to-help-companies-market-to-ai-agents/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://www.startup.eu/investments/outcome1ai-1-35-m-seed-12-2026/&quot; target=&quot;_blank&quot;&gt;https://www.startup.eu/investments/outcome1ai-1-35-m-seed-12-2026/&lt;/a&gt;&lt;/li&gt;
+&lt;/ol&gt;&lt;/section&gt;&lt;/section&gt;</content:encoded></item><item><title>Magpie 使用指南：把付费订阅池化，供任意 AI Agent 调用</title><link>https://kakue.top/posts/aicoding/magpie/</link><guid isPermaLink="true">https://kakue.top/posts/aicoding/magpie/</guid><description>Magpie 是运行在本机的 LLM 网关与桌面应用，把 Claude、ChatGPT、Copilot、GLM、Kimi 等订阅和 API Key 统一池化，供 Claude Code、Codex、Gemini CLI、OpenCode 等 Agent 共享调用；本文介绍安装上手、核心亮点、常用命令，以及它与 CC Switch 的定位差异和热度观察。</description><pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate><content:encoded>&lt;section&gt;&lt;h2&gt;一、Magpie 解决什么问题&lt;a href=&quot;#一magpie-解决什么问题&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;同时用多个 AI 编程 Agent 时，常见的痛点是：&lt;/p&gt;&lt;ul&gt;
 &lt;li&gt;每个 Agent 各自维护一份配置文件，格式、Key、Base URL 都不一样，切换供应商要手动改 JSON / TOML；&lt;/li&gt;
 &lt;li&gt;付费订阅被锁在购买它的那个 Agent 里：Claude Code 用不了 ChatGPT 订阅，Codex 也用不上 Claude 的额度；&lt;/li&gt;
 &lt;li&gt;某个账号配额耗尽后只能停下来等重置，或手动换到另一个供应商；&lt;/li&gt;
