@@ -7,7 +7,7 @@ description: T3 Code 是运行在本机的开源 Agent 控制平面，统一管�
 tags: [AI Coding, T3 Code, Claude Code, Codex, OpenCode, Agent 工作台, Git Worktree, 远程开发]
 category: AI
 draft: false
-pinned: false
+pinned: true
 comment: true
 ---
 
