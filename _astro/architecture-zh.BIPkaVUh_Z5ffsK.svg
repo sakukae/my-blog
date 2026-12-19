@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 560" width="1160" height="560" role="img" aria-label="T3 Code 架构：主机上的 Agent CLI 由 T3 Code 服务统一调度，桌面、网页和手机连接同一批线程">
+  <title>T3 Code 架构概览</title>
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.2" flood-color="#000" flood-opacity="0.06"/>
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000" flood-opacity="0.07"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#c7c7cc"/>
+    </marker>
+  </defs>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Helvetica, Arial, sans-serif">
+    <rect width="1160" height="560" fill="#f7f7f8"/>
+    <text x="40" y="50" font-size="24" font-weight="700" fill="#111112">T3 Code：本机 Agent 的统一控制平面</text>
+    <text x="40" y="82" font-size="14" fill="#6e6e73">T3 Code 不自带模型，也不替代 Claude Code、Codex 等 CLI；它把已登录的 Agent、线程、Worktree、Diff 和 PR 收进同一界面。</text>
+
+    <rect x="40" y="118" width="320" height="330" rx="20" fill="#ffffff" stroke="rgba(17,17,18,0.10)" filter="url(#shadow)"/>
+    <text x="72" y="158" font-size="18" font-weight="700" fill="#111112">主机环境</text>
+    <text x="72" y="184" font-size="13.5" fill="#6e6e73">代码、Git 仓库和 Agent CLI 都运行在这台机器上</text>
+
+    <rect x="72" y="212" width="256" height="42" rx="12" fill="#f2f4ff"/>
+    <text x="92" y="238" font-size="14" font-weight="600" fill="#3457c8">项目文件夹 / Git 仓库</text>
+
+    <g font-size="13" fill="#3a3a3c">
+      <rect x="72" y="276" width="118" height="34" rx="10" fill="#f7f7f8" stroke="rgba(17,17,18,0.08)"/>
+      <text x="90" y="298">Claude Code</text>
+      <rect x="210" y="276" width="118" height="34" rx="10" fill="#f7f7f8" stroke="rgba(17,17,18,0.08)"/>
+      <text x="228" y="298">Codex CLI</text>
+      <rect x="72" y="322" width="118" height="34" rx="10" fill="#f7f7f8" stroke="rgba(17,17,18,0.08)"/>
+      <text x="90" y="344">OpenCode</text>
+      <rect x="210" y="322" width="118" height="34" rx="10" fill="#f7f7f8" stroke="rgba(17,17,18,0.08)"/>
+      <text x="228" y="344">Grok Build</text>
+      <rect x="72" y="368" width="118" height="34" rx="10" fill="#f7f7f8" stroke="rgba(17,17,18,0.08)"/>
+      <text x="90" y="390">Antigravity</text>
+      <rect x="210" y="368" width="118" height="34" rx="10" fill="#f7f7f8" stroke="rgba(17,17,18,0.08)"/>
+      <text x="228" y="390">Kiro / Pi / fx</text>
+    </g>
+    <text x="72" y="426" font-size="12.5" fill="#6e6e73">也可通过 ACP Registry 接入其他 Agent</text>
+
+    <line x1="360" y1="283" x2="430" y2="283" stroke="#c7c7cc" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+    <rect x="430" y="118" width="300" height="330" rx="20" fill="#111112" filter="url(#shadow)"/>
+    <text x="462" y="158" font-size="18" font-weight="700" fill="#ffffff">T3 Code Server</text>
+    <text x="462" y="184" font-size="13.5" fill="#c7c7cc">在主机上启动服务，管理所有线程与本地状态</text>
+
+    <g font-size="13.5" fill="#ffffff">
+      <rect x="462" y="216" width="236" height="38" rx="11" fill="rgba(255,255,255,0.10)"/>
+      <text x="482" y="240">线程 Thread：一个任务一条会话</text>
+      <rect x="462" y="268" width="236" height="38" rx="11" fill="rgba(255,255,255,0.10)"/>
+      <text x="482" y="292">Worktree：独立目录与 Git 分支</text>
+      <rect x="462" y="320" width="236" height="38" rx="11" fill="rgba(255,255,255,0.10)"/>
+      <text x="482" y="344">Diff、终端、子代理与预览面板</text>
+      <rect x="462" y="372" width="236" height="38" rx="11" fill="rgba(255,255,255,0.10)"/>
+      <text x="482" y="396">提交、推送、PR 与用量配额视图</text>
+    </g>
+
+    <line x1="730" y1="283" x2="800" y2="283" stroke="#c7c7cc" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+    <rect x="800" y="118" width="320" height="330" rx="20" fill="#ffffff" stroke="rgba(17,17,18,0.10)" filter="url(#shadow)"/>
+    <text x="832" y="158" font-size="18" font-weight="700" fill="#111112">多端客户端</text>
+    <text x="832" y="184" font-size="13.5" fill="#6e6e73">同一账号下看到同一批环境和线程</text>
+
+    <g font-size="13" fill="#3a3a3c">
+      <rect x="832" y="216" width="118" height="38" rx="11" fill="#f7f7f8" stroke="rgba(17,17,18,0.08)"/>
+      <text x="852" y="240">桌面应用</text>
+      <rect x="970" y="216" width="118" height="38" rx="11" fill="#f7f7f8" stroke="rgba(17,17,18,0.08)"/>
+      <text x="990" y="240">网页应用</text>
+      <rect x="832" y="268" width="118" height="38" rx="11" fill="#f7f7f8" stroke="rgba(17,17,18,0.08)"/>
+      <text x="852" y="292">iOS App</text>
+      <rect x="970" y="268" width="118" height="38" rx="11" fill="#f7f7f8" stroke="rgba(17,17,18,0.08)"/>
+      <text x="990" y="292">Android App</text>
+    </g>
+
+    <rect x="832" y="330" width="256" height="86" rx="12" fill="#ecfaf6"/>
+    <text x="852" y="358" font-size="13.5" font-weight="600" fill="#177963">远程连接方式</text>
+    <text x="852" y="384" font-size="12.5" fill="#3a3a3c">T3 Connect · 局域网 · Tailscale HTTPS</text>
+    <text x="852" y="406" font-size="12.5" fill="#3a3a3c">桌面端也可通过 SSH 接入远程主机</text>
+
+    <text x="40" y="496" font-size="13" fill="#6e6e73">注意：主机需要保持开机和服务运行；手机或浏览器只是客户端，不会在云端替你执行代码。</text>
+  </g>
+</svg>
